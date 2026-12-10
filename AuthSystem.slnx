@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/AuthSystem.Api/AuthSystem.Api.csproj" Id="0062b906-ebda-4922-9b86-2b9e10338d4d" />
+    <Project Path="src/Backend/AuthSystem.Application/AuthSystem.Application.csproj" />
+    <Project Path="src/Backend/AuthSystem.Domain/AuthSystem.Domain.csproj" />
+    <Project Path="src/Backend/AuthSystem.Infrastructure/AuthSystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/AuthSystem.Communication/AuthSystem.Communication.csproj" Id="f1d7f140-0a64-4911-bdb9-61305e3a64b8" />
+    <Project Path="src/Shared/AuthSystem.Exception/AuthSystem.Exception.csproj" Id="de01a18f-1d59-4527-a42b-f9c3e492c45d" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
